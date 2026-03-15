@@ -83,5 +83,8 @@ Android is a trademark of Google LLC.
 Download from Play Store:  
 https://play.google.com/store/apps/details?id=com.ideastocode.texttospeech&pcampaignid=web_share
 
+Download from App Store:  
+https://apps.apple.com/us/app/text-to-speech-tts-offline/id6759808824
+
 > Note: This application does **not** use eSpeak NG.  
 
